@@ -133,7 +133,7 @@ As mentioned, Notepad++ will default to using the `userDefineLang.xml` file to h
 
 ## UDL and Themes
 
-The User Defined Languages are (mostly) _not_ affected by your [active theme](../preferences/#style-configurator).  This means that if you change theme (including going to [Dark Mode](../preferences/#dark-mode) which changes the theme to `DarkModeDefault`), you might have to edit your UDL colors to be readable.  The UDL doesn't override most of the settings in the [Style Configurator's "Global Styles"](../preferences/#global-styles) settings for the active theme, so some of the settings might make your UDL colors hard to read:
+The User Defined Languages are (mostly) _not_ affected by your [active theme](../preferences/#style-configurator).  This means that if you change theme (including going to [Dark Mode](../preferences/#dark-mode) which changes the theme to `DarkModeDefault` -- but see [UDL and Dark Mode (below)](#udl-and-dark-mode)), you might have to edit your UDL colors to be readable.  The UDL doesn't override most of the settings in the [Style Configurator's "Global Styles"](../preferences/#global-styles) settings for the active theme, so some of the settings might make your UDL colors hard to read:
 
 * the UDL overrides the foreground color for text, and the background color for text (if transparency is not activated); however, the UDL does _not_ override the background color for spaces or the blank space that fills the unused portions of the editor view, so if your UDL default background does not match the theme's default background, the UDL-based document may look strange
 * the UDL does not override the **Selected text colour** or **current line background**, so if your UDL's colors do not provide good contrast with these settings from the theme, selected text will be hard to read
@@ -143,6 +143,20 @@ Since you can set the colors of a UDL to whatever you want, you can manually mak
 If you don't want to override the foreground and/or background text color for some parts of your UDL, activate transparency for those styles. This allows you to create an UDL that works for multiple themes. For example, activate transparency for background and foreground color of your UDL default style,  then activate transparency for background color of your keywords too, and select a foreground color for your keywords that works for multiple themes.
 
 If you want to define multiple UDL using the same basic color scheme as your active theme, you can start by setting the colors of the default **User Defined Language**, then **Create New** for each UDL that you want to match that scheme, customizing the rules for each new UDL.  (As soon as you exit Notepad++, the changes to the default UDL will be lost, but all the themes that you created from that will keep the colors they inherited.)
+
+## UDL and Dark Mode
+
+Notepad++ has had the ability to have two copies of the same UDL, one for Dark and one for Light.  Notepad++ even distributes an example of that, with the Markdown UDL files.  If Notepad++ is in Dark Mode when you load a markdown file, it will use `Markdown (preinstalled dark mode)`; if Notepad++ is in Light Mode when you load a markdown file, it will use `Markdown (preinstalled)` (the light-mode UDL).  This is done by having the light mode definition use:
+```
+<UserLang name="Markdown (preinstalled)" ext="md markdown" udlVersion="2.1">
+```
+and the dark mode definition use
+```
+<UserLang name="Markdown (preinstalled dark mode)" ext="md markdown" darkModeTheme="yes" udlVersion="2.1">
+```
+So if you create two copies of your UDL, with a different name field, but same extension list, then add the `darkModeTheme="yes"` to the XML definition for the dark mode variant, but don't have that attribute for the light-mode variant of the definition, Notepad++ correctly picks the right UDL variant for your mode.  (There is no way to set `darkModeTheme="yes"` from the **Define Your Language dialog**, so it has to be done by editing the XML directly.)
+
+Through v8.9.9.1, if you change back and forth between Light and Dark modes, an already-opened markdown will not change to the other color scheme (though if you close and re-open the file, it will honor whichever mode Notepad++ is currently in).  (_Coming Soon: Starting in vTBD, when you switch back and forth between Light and Dark mode, if you have both UDL versions defined, Notepad++ will automatically switch you to the right light/dark version of the UDL._)
 
 ## Import a UDL
 
