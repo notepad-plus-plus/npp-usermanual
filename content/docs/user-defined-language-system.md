@@ -104,6 +104,10 @@ Summary:
 | ![](../images/udl-named.png) | Changes made to this UDL _will_ be present the next time you run Notepad++, because it's been named `MyLanguageName`. |
 
 
+Changes made will be saved to the UDL definition on disk as soon as the dialog or docked panel is closed.  (New to v8.9.9.2. In earlier versions, changes to UDL would be saved when Notepad++ exited.)
+
+If you call a UDL the exact same name as the menu entry for a built-in language, then that UDL will take precedence over the built-in language with the same name, when loaded as part of a session (including the default session).  (New to v8.9.9.2.  In earlier versions, the built-in language took priority.)  This is similar to the behavior that if you define an extension for a UDL, that extension mapping will take priority over the same extension being mapped to a built-in language.
+
 ## UDL File Locations
 
 If you created or imported a UDL using the **User Defined Languages** dialog inside Notepad++, they will be in the `userDefineLang.xml` file.  This single file often holds multiple UDL definitions.
@@ -156,7 +160,7 @@ and the dark mode definition use
 ```
 So if you create two copies of your UDL, with a different name field, but same extension list, then add the `darkModeTheme="yes"` to the XML definition for the dark mode variant, but don't have that attribute for the light-mode variant of the definition, Notepad++ correctly picks the right UDL variant for your mode.  (There is no way to set `darkModeTheme="yes"` from the **Define Your Language dialog**, so it has to be done by editing the XML directly.)
 
-Through v8.9.9.1, if you change back and forth between Light and Dark modes, an already-opened markdown will not change to the other color scheme (though if you close and re-open the file, it will honor whichever mode Notepad++ is currently in).  (_Coming Soon: Starting in vTBD, when you switch back and forth between Light and Dark mode, if you have both UDL versions defined, Notepad++ will automatically switch you to the right light/dark version of the UDL._)
+When you switch back and forth between Light and Dark mode, if you have both UDL versions defined, Notepad++ will automatically switch you to the right light/dark version of the UDL.  (New to v8.9.9.2.  In previous versions, if you change back and forth between Light and Dark modes, an already-opened UDL-based file will not change to the other color scheme; though if you close and re-open the file, it will honor whichever mode Notepad++ is currently in).
 
 ## Import a UDL
 
