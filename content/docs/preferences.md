@@ -7,7 +7,7 @@ There are three main dialogs for editing preferences and other user-defined sett
 
 For settings not covered by the three main dialogs, there are [other toggles and settings](#other-toggles-and-settings) which can be found in various dialogs, menus, and configuration files.
 
-As noted in the [Configuration Files](../config-files) documentation, Notepad++ writes the configuration files when it exits, which means that, when you make a change using Notepad++ menus and dialogs described below, your change will _not_ be written to the configuration file until Notepad++ exits.
+As noted in the [Configuration Files](../config-files) documentation, Notepad++ writes the configuration files when the Preference dialog is closed (new to v8.9.9.2; in previous versions, it only wrote when Notpead++ exited, which means that, in older versions, when you make a change using Notepad++ menus and dialogs described below, your change will _not_ be written to the configuration file until Notepad++ exits).
 
 ## Preferences
 
@@ -120,6 +120,7 @@ These influence editing ([carets](../editing/#caret-and-cursor "typing/insertion
 * `☐ Apply custom color to selected text foreground`: Allows the foreground color to be specified in **[Settings > Style Configurator > Language: `Global Styles`](#global-styles) > Style: `Selected text colour`**, rather than just the background color.
 * `☐ Disable advanced scrolling feature (if you have touchpad problem)`: designed to help if you have a problem with your touchpad.
 * `☐ Disable selected text drag-and-drop`: When checkmarked, you will no longer be able to select text then drag-and-drop the selection to move that section of text in the document.  (This checkmark if you find yourself accidentally dragging selected text to a new location instead of starting a new selection, and want to prevent that accidental edit.)
+* `☐ Enable word wrap by default for each document`: When checkmarked, long lines will be wrapped bu default.  This is the default state of word-wrap for every file when opened or first launched (and equivalent to the global toggle state that was used in v8.9.9.1 and earlier). The [**View > Word Wrap**](../views/#wrapping) or [toolbar equivalent](../user-interface/#toolbar) can be used to change the wrapping state for an individual file. (New to v8.9.9.2.)
 
 ### Editing 2
 

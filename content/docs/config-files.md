@@ -12,7 +12,7 @@ Notepad++ offers a comprehensive user interface to review or change most of its 
 - Editing previously-recorded macros, or crafting new macros manually
 - Adding keywords to a language, because the new language version isn't matched yet
 
-Please note that Notepad++ writes the configuration files when it exits, which is why the [Editing Configuration Files](#editing-configuration-files) section below says that Notepad++ may overwrite your changes. But this also means that, when you make a change using Notepad++ menus and dialogs (like changing a preference, or saving a macro), your change will not be written to the configuration file until Notepad++ exits. So if you open up the configuration file after you have changed the preference but before you have exited Notepad++, you will _not_ see that change reflected in the file yet. Do not be surprised by this.
+Please note that Notepad++ writes the configuration files when it exits, which is why the [Editing Configuration Files](#editing-configuration-files) section below says that Notepad++ may overwrite your changes. (Prior to v8.9.9.2, this also meant that, when you make a change using Notepad++ menus and dialogs -- like changing a preference, or saving a macro -- your change will not be written to the configuration file until Notepad++ exits. So if you open up the configuration file after you have changed the preference but before you have exited Notepad++, you will _not_ see that change reflected in the file yet. Do not be surprised by this.  That was changed in v8.9.9.2, so that Preferences and UDLs will be saved to disk when their dialogs are closed.)
 
 ## Configuration Files Location
 
