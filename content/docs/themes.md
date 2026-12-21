@@ -1,6 +1,6 @@
 ---
 title: Themes
-weight: 160
+weight: 280
 ---
 
 ## What are Themes
@@ -15,7 +15,7 @@ The `stylers.xml` and other Theme files store the colors, font and bold/italic/u
 
 ## Editing and Creating Themes
 
-The easiest way to edit an existing theme is to use the [Style Configurator](../preferences/#style-configurator) to edit the various styles.  
+The easiest way to edit an existing theme is to use the [Style Configurator](../preferences/#style-configurator) to edit the various styles.
 
 But you can also edit the underlying XML file: `stylers.xml` (the default theme) is in the main configuration directory; all the other themes have their own file in the `Themes\` subdirectory.  [Config Files > Highlighting schemes: `stylers.xml`](../config-files/#highlighting-schemes-stylersxml) has the details on the XML format for themes, to help with manually editing it.
 
@@ -39,7 +39,7 @@ Starting in v8.8.9, Notepad++ will propagate new Languages and new styles inside
 
 ### Before Notepad++ v8.8.9
 
-When you install/update Notepad++, the installer will populate `<installation_dir>\Themes\*.xml` with the most recent copies of the standard Themes, and will overwrite the `<installation_dir>\stylers.model.xml` to make sure that the source of the default theme contains all the appropriate [syntax-highlighting languages](../programming-languages/) and all the most-recent general interface styles in Style Configurator's [**Global Styles**](../preferences/#global-styles).  
+When you install/update Notepad++, the installer will populate `<installation_dir>\Themes\*.xml` with the most recent copies of the standard Themes, and will overwrite the `<installation_dir>\stylers.model.xml` to make sure that the source of the default theme contains all the appropriate [syntax-highlighting languages](../programming-languages/) and all the most-recent general interface styles in Style Configurator's [**Global Styles**](../preferences/#global-styles).
 
 However, except for a new installation (where you don't already have `%AppData%\Notepad++\stylers.xml`), your copy of the the default theme and any themes you have in the `%AppData%\Notepad++\Themes` will _not_ be updated or overwritten (because the Developer doesn't want you to lose any customizations).  If you use the default theme, and have not customized any styles in the Style Configurator, then the easiest way to update the default theme is to exit Notepad++, delete `%AppData%\Notepad++\stylers.xml`, and restart Notepad++, which will recreate your `stylers.xml` from the most-recent `stylers.model.xml`; however, if you had any Style Configurator customizations (including colors, fonts, or per-language user-defined extensions or user-defined keywords), they _will_ be lost if you delete `stylers.xml`.
 

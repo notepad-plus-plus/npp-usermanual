@@ -1,6 +1,6 @@
 ---
 title: Right Click - Edit With Notepad++
-weight: 190
+weight: 320
 ---
 
 ## Shell Extension

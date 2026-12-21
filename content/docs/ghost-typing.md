@@ -1,6 +1,6 @@
 ---
 title: Ghost Typing
-weight: 200
+weight: 330
 ---
 
 Ghost typing can be used to launch Notepad++ with an auto-typing text. Use command line arguments **-qn**, **-qt** or **-qf** to trigger it.

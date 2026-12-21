@@ -1,6 +1,6 @@
 ---
 title: Views
-weight: 30
+weight: 50
 ---
 
 The View menu controls the look of Notepad++, including how Notepad++ and the Windows operating system interact, what features and panels are active inside Notepad++, and whether there are one or two Views (visible files) active at the same time.

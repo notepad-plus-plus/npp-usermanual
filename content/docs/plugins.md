@@ -1,7 +1,7 @@
 ---
 title: Plugins
 linktitle: Plugins
-weight: 110
+weight: 220
 ---
 
 Notepad++ is very extensible using so called plugins. Plugins are small or big

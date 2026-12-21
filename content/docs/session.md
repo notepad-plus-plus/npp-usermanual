@@ -1,7 +1,7 @@
 ---
 title: Sessions, Workspaces, and Projects
 linktitle: sessions
-weight: 40
+weight: 60
 ---
 
 # Sessions, Workspaces, and Projects

@@ -1,6 +1,6 @@
 ---
 title: Editing
-weight: 10
+weight: 30
 ---
 
 ## Caret and Cursor

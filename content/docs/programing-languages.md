@@ -1,6 +1,6 @@
 ---
 title: Syntax Highlighting - Built-in Languages
-weight: 70
+weight: 90
 ---
 
 ## Supported Programming Languages
