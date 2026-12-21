@@ -1,6 +1,6 @@
 ---
 title: Auto-Completion
-weight: 60
+weight: 80
 ---
 
 ## What is Auto-completion

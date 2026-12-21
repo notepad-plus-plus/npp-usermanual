@@ -1,7 +1,7 @@
 ---
 title: Configuration Files Details
 linktitle: config-files
-weight: 150
+weight: 260
 ---
 
 # Configuration Files

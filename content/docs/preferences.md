@@ -1,6 +1,6 @@
 ---
 title: Preferences
-weight: 140
+weight: 250
 ---
 
 There are three main dialogs for editing preferences and other user-defined settings: [Preferences](#preferences), [Style Configurator](#style-configurator) and [Shortcut Mapper](#shortcut-mapper).  The Shortcut Mapper is a list of keyboard shortcuts to everything that can have one in Notepad++. Style Configurator allows changing the visual appearance of anything that has a color or a font. The Preferences dialog manages most other user-settings.  While there are various aspects in Notepad++ that are not configurable, you may not even notice them.

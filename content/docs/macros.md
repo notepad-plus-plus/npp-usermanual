@@ -1,7 +1,7 @@
 ---
 title: Macros - Task Automation
 linktitle: Macros
-weight: 90
+weight: 200
 ---
 
 Notepad++ is capable of recording some of your actions you perform while editing

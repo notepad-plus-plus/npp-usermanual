@@ -1,6 +1,6 @@
 ---
 title: Syntax Highlighting - User Defined Languages
-weight: 80
+weight: 100
 ---
 
 ## What are User Defined Languages
