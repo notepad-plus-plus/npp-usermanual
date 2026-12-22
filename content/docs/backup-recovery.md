@@ -84,9 +84,11 @@ e.g. look for a new folder like:
 "C:\Users\[LoginName]\AppData\Local\Temp\Notepad++_RECOVERY_yyyymmdd_hhmmdd\"
 ```
 
-where you should then find all the Notepad++ dirty doc/tab buffers stored into files like:
+where you should then find all the Notepad++ "dirty" doc/tab buffers ("dirty" documents or tabs are buffers that had unsaved changes) stored into files like:
 
 `File0001_utf8.dump`, `File0002_utf8.dump`, etc.
+
+Any files that Notepad++ creates the `.dump` file for will be not be in the active session the next time Notepad++ opens, so you will have to navigate to the RECOVERY folder and open the `.dump` files in order to access the contents.
 
 #### Crash Dump: To Help Debug
 
