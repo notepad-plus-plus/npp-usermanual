@@ -385,7 +385,7 @@ Affects the operations found in the **Find** dialog tabs.
 
 ### Backup
 
-Defines whether or not to perform saving sessions, periodic backup, and backup on save.
+Defines whether or not to perform saving sessions, periodic backup, and backup on save.  For more on backing up and recovering files, see the manual page on [Backup & Recovery](../backup-recovery/#session-snapshot-and-periodic-backup), and the [Community Forum "backup" FAQ](https://community.notepad-plus-plus.org/topic/21782/faq-periodic-backup-vs-autosave-plugin).
 
 * **Session snapshot and periodic backup**
     * `☐ Remember current session for next launch`: The current session is the current list of open files.  The next time you run Notepad++, it will open with that same list of files.
@@ -393,14 +393,7 @@ Defines whether or not to perform saving sessions, periodic backup, and backup o
         * It is not possible to select this option without `☐ Remember current session ...` also being active.
         * This is also how you enable Notepad++ to remember unsaved changes.
         * This will allow you to exit Notepad++ and resume, remembering changes to files that hadn't been intentionally saved.
-        * When you exit Notepad++ with unsaved changes, Notepad++ will _not_ ask you to save changes.  It will just keep the periodic backup file, and reload from there rather than from the normal disk location for the file.
-        * If you want Notepad++ to ask you to save edited files every time you close the file or exit Notepad++, do not enable this option.
-        * This is _not_ a long-term backup option.
-          * Every time you do a manual save, or every time you close the file while leaving Notepad++ open, this periodic backup of the file will be deleted.
-          * If there is a Notepad++ crash or Windows crash, it is possible for you to lose data.
-        * Periodic Backup file naming:
-          *  For _named_ files (existing or saved files that have recent edits) the name of the backup file (in the listed directory) is `filename.ext@yyyy-mm-dd_hhmmss`, where `filename.ext` is from the main file.  As soon as you manually save the file (so it’s written to disk in the real location), the backup goes away, because the purpose of the periodic backup is to save a copy of a file that you’ve edited but not saved. The timestamp part of the periodic-backup-name is based on the first automatic save after the last manual save. Example: if you saved a file at 8:10:00am, the backup would go away; then, at 8:12:30am, you type something but don’t save, so sometime within N seconds of that (8:12:30+N) it will periodic-backup-save and make a file with a timestamp about then – something like `filename.ext@2021-06-23_081234`. If you left for a while (or exited Notepad++ and reloaded) and came back at 12:34:56pm and typed another character, it would do it’s periodic-backup-save on that file again so the last-modified time of the backup would be updated), but the name of the periodic-backup file will remain the same.
-          *  For _unnamed_ files (new files that haven't been saved) the name of the backup file (in the listed directory) is `new NNN@yyyy-mm-dd_hhmmss`, where `new NNN` matches the name listed in the tab title. Since `new NNN` files are by definition not manually saved, the timestamp in the periodic-backup filename is based on when it did the first periodic-backup-save for that unnamed file.
+        * For more, see the details in [Backup & Recovery: Session Snapshot and Periodic Backup](../backup-recovery/#session-snapshot-and-periodic-backup)
         * **WARNING**: The Notepad++ periodic backup feature in multi-instance setups will work only for the first Notepad++ instance; there will be no periodic backup for subsequent instances.
     * `☐ Remember inaccessible files from past session`: Changes the behavior of how Notepad++ handles files that don't seem to exist when Notepad++ loads the session.  With the option checkmarked, sessions can remember files even if they don't exist any more, based on your reply to a dialog box; if it is not checkmarked, sessions will not remember missing files.  There is more about this behavior documented in [Sessions > Inaccessible Files](../session/#inaccessible-files).
 * **Backup on save**
@@ -428,11 +421,7 @@ Defines whether or not to perform saving sessions, periodic backup, and backup o
 
 #### Important backup information
 
-This bears repeating: with `☐ Enable session snapshot and periodic backup` on, Notepad++ will allow you to exit with unsaved changes without asking you to save, and unless an error occurs, the next time you run Notepad++, your unsaved changes will still be there.  Notepad++ has been coded in such a way as to make this periodic backup as reliable as possible.  However, there are crashes and errors possible outside of Notepad++'s control, and there is no guarantee or warranty that your unsaved data will remain after a crash or other major system error.  Once you manually save, the periodic backup is deleted.  The builtin periodic backup should not be considered a long-term backup option, and unsaved changes in files should always be considered as volatile and unsaved.
-
-Backup on save is the long-term backup solution built into Notepad++: Simple backup will just keep one copy that matches the most recent save of the file; verbose backup keeps multiple copies with date stamps.  The location of backup-on-save backup files is described above.
-
-If you are editing mission-critical files: Your data is your responsibility.  It is recommended to always use dedicated backup software in addition to any periodic-backup or backup-on-save features you have enabled.  You may want to look into the AutoSave plugin (available through **Plugins > Plugins Admin**) for better control of automated-saving while changes are being made -- though if you install that plugin, understand that you have to configure it before it will automatically save your file(s) for you.  Using cloud-based folders may provide backup and/or revision history.  A dedicated revision control system, such as Git or Subversion, will provide control over your version history.
+If you are editing mission-critical files: Your data is your responsibility.  (The rest of this section has been moved to [Backup & Recovery > Important Backup Information](../backup-recovery/#important-backup-information).)
 
 ### Auto-Completion
 
