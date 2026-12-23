@@ -81,7 +81,7 @@ The possible emergency dump creates a unique (crash-time based) sub-folder in th
 e.g. look for a new folder like:
 
 ```
-"C:\Users\[LoginName]\AppData\Local\Temp\Notepad++_RECOVERY_yyyymmdd_hhmmdd\"
+"C:\Users\[LoginName]\AppData\Local\Temp\Notepad++_RECOVERY_yyyymmdd_hhmmss\"
 ```
 
 where you should then find all the Notepad++ "dirty" doc/tab buffers ("dirty" documents or tabs are buffers that had unsaved changes) stored into files like:
